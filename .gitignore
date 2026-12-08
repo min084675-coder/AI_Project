@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 *.pyo
 .env
+
+# GitHub sync test: edited remotely by ChatGPT on 2026-12-08
